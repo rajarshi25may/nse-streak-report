@@ -22,7 +22,7 @@ EMAIL_TO = os.getenv("EMAIL_TO")
 
 
 # ============================================================
-# TRADING DAY AND SHEET INPUT-
+# TRADING DAY AND SHEET INPUT
 # ============================================================
 
 
